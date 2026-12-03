@@ -79,6 +79,7 @@ __recovery/
 *.stat
 
 # Outers
+*.lnk
 *.log
 *.BAT
 Antigos/
