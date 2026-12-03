@@ -77,3 +77,23 @@ __recovery/
 
 # Castalia statistics file (since XE7 Castalia is distributed with Delphi)
 *.stat
+
+# Outers
+*.log
+*.BAT
+Antigos/
+Schemas/BPe/
+Schemas/CTe/
+Schemas/DCe/
+Schemas/DeRE/
+Schemas/eSocial/
+Schemas/GNRe/
+Schemas/GTIN/
+Schemas/MDFe/
+Schemas/NF3e/
+Schemas/NFAg/
+Schemas/NFCom/
+Schemas/NFeABI/
+Schemas/NFGas/
+Schemas/ONE/
+Schemas/Reinf/
